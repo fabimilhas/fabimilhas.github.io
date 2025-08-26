@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+
+header {
+    background-color: black;
+    height: 90px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav {
+    width: 60%;
+}
+
+ul {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+li{
+    list-style: none;
+    color: aliceblue;
+    cursor: pointer;
+    font-size: 19px;
+    transition: .5s;
+    font-family: "kdam Thmor Pro", sans-serif ;
+}
+
+li:hover{
+    color: #D21617
+}
+
+#logo {
+    height: auto;
+    width: 150px;
+}
+#container{
+    display: flex;
+    width: 100%;
+    height: 500px;
+    color: #fff;
+    font-family: "Kdam Thmor Pro", sans-serif;
+    background-color: #D21617;
+    margin-top: 40px;
+}
+
+h3 {
+    display: flex;
+    width: 20%;
+    padding: 80px;
+    color: #fff;
+    font-family:"Kdam Thmor Pro", sans-serif;
+    background-color: #D21617;
+    margin-top: 80px;
+}
+#form {
+    width: 80%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 50px;
+    color: aliceblue;
+    font-family:"Kdam Thmor Pro", sans-serif;
+    padding-top: 80px;
+    background-color: #D21617;
+    justify-content: space-evenly;
+    
+}
+form {
+    border-radius: 20px;
+    width: 30%;
+    padding: 10px 20px 5px 20px;
+    border: 2px dotted white;
+}
+#range {
+    margin-left: 20px;
+    padding-block: 20px;
+    width: 200px;
+}
+p {
+    font-size: x-small;
+    display: inline-block;
+    padding-inline: 20px;
+}
+label {
+    display: block;
+}
+
+textarea {
+    row-gap: 20px;
+    background-color: #fff;
+    width: 250px;
+}
+
+button {
+    width: 70px;
+    height: 40px;
+    background-color: #fff;
+    color: #000;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .8s;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    margin-top: 25px;
+}
+button:hover{
+    background-color: #000;
+    color: #fff;
+}
+
+footer{
+    height: 300px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+span{
+    color: #fff;
+    font-family:"Kdam Thmor Pro", sans-serif;
+}
+.footer-navigation {
+    display: none;
+}
+.footer-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .footer-navigation {
+        display: block;
+        margin-top: 30px;
+    }
+    nav {
+        display: none;
+    }
+    #container {
+        width: 100%;
+        height:900px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;  
+    }
+    h3{
+        
+        width: 90%;
+        margin-left: 40px;
+       
+    }
+    #form{
+        margin-left: 0;
+    }
+    form{
+        width: 90%;
+        margin-left: 0;
+    }
+
+}
